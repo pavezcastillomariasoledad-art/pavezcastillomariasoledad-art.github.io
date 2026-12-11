@@ -1,118 +1,681 @@
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <meta name="description" content="Los viajes y aventuras de María Soledad Pavez Castillo. Descubre lugares, paisajes y experiencias a través de YouTube.">
+
 <title>Los viajes de María Soledad | Aventuras por el mundo</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f7f7f4;color:#24332f;line-height:1.6}
-header{background:#173d35;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+
+body{
+font-family:Arial,sans-serif;
+background:#f7f7f4;
+color:#24332f;
+line-height:1.6;
+}
+
+header{
+background:#173d35;
+color:white;
+padding:18px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
 .logo{font-size:20px;font-weight:bold}
-nav a{color:white;text-decoration:none;margin-left:17px;font-size:14px}
-.hero{min-height:490px;padding:90px 8%;display:flex;align-items:center;text-align:center;justify-content:center;color:white;background:linear-gradient(120deg,rgba(9,37,31,.55),rgba(9,37,31,.20)),url('capturada.jpg') center/cover}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:17px;
+font-size:14px;
+}
+
+nav a:hover{color:#f3c879}
+
+.hero{
+min-height:490px;
+padding:90px 8%;
+display:flex;
+align-items:center;
+text-align:center;
+justify-content:center;
+color:white;
+background:
+linear-gradient(120deg,rgba(9,37,31,.65),rgba(9,37,31,.25)),
+url('capturada.jpg') center/cover;
+}
+
 .hero div{max-width:750px}
-.hero h1{font-size:clamp(38px,7vw,65px);line-height:1.12;margin-bottom:20px}
+
+.hero h1{
+font-size:clamp(38px,7vw,65px);
+line-height:1.12;
+margin-bottom:20px;
+}
+
 .hero p{font-size:19px;margin-bottom:28px}
-.btn{display:inline-block;background:#d9a85b;color:#17352e;padding:14px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin:6px}
+
+.btn{
+display:inline-block;
+background:#d9a85b;
+color:#17352e;
+padding:14px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+margin:6px;
+border:0;
+cursor:pointer;
+}
+
 .btn:hover{background:white}
+
 section{padding:65px 8%;text-align:center}
-h2{font-size:32px;margin-bottom:15px;color:#214b40}
-.intro{max-width:750px;margin:auto;color:#58645f}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px;text-align:left}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 5px 20px #00000010}
-.card img{width:100%;height:190px;object-fit:cover;display:block}
+
+h2{
+font-size:32px;
+margin-bottom:15px;
+color:#214b40;
+}
+
+.intro{
+max-width:750px;
+margin:auto;
+color:#58645f;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+margin-top:35px;
+text-align:left;
+}
+
+.card{
+background:white;
+border-radius:14px;
+overflow:hidden;
+box-shadow:0 5px 20px #00000010;
+}
+
+.card img{
+width:100%;
+height:190px;
+object-fit:cover;
+display:block;
+}
+
 .card-content{padding:20px}
+
 .card h3{color:#214b40;margin-bottom:8px}
+
 .card p{color:#66716c;font-size:14px}
+
 .youtube{background:#e8eee9}
-.youtube-box{max-width:700px;margin:25px auto 0;background:white;border-radius:16px;padding:35px 22px;box-shadow:0 5px 20px #00000010}
+
+.youtube-box{
+max-width:700px;
+margin:25px auto 0;
+background:white;
+border-radius:16px;
+padding:35px 22px;
+box-shadow:0 5px 20px #00000010;
+}
+
 .youtube-box h3{font-size:25px;margin-bottom:12px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:30px}
-.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px}
-footer{background:#173d35;color:white;text-align:center;padding:35px 15px}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:12px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:12px;
+}
+
+/* REPRODUCTOR MUSICAL */
+
+.music{
+background:#e8eee9;
+padding:35px 15px;
+text-align:center;
+}
+
+.music-box{
+max-width:600px;
+margin:20px auto 0;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px #00000010;
+}
+
+.music-box p{margin-bottom:15px}
+
+.music-button{
+background:#173d35;
+color:white;
+padding:12px 20px;
+border:0;
+border-radius:25px;
+margin:5px;
+cursor:pointer;
+font-size:15px;
+}
+
+.music-button:hover{
+background:#d9a85b;
+color:#173d35;
+}
+
+.music-box input{
+width:130px;
+vertical-align:middle;
+}
+
+/* FORMULARIO DE CONTACTO */
+
+.contacto{background:#f7f7f4}
+
+.contacto-box{
+background:white;
+max-width:600px;
+margin:30px auto 0;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px #00000010;
+}
+
+.contacto-box input,
+.contacto-box textarea{
+width:100%;
+padding:13px;
+margin:9px 0;
+border:1px solid #ccc;
+border-radius:7px;
+font-size:15px;
+font-family:Arial,sans-serif;
+}
+
+.contacto-box textarea{resize:vertical}
+
+.enviar{
+background:#173d35;
+color:white;
+padding:14px 30px;
+border:0;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.enviar:hover{
+background:#d9a85b;
+color:#173d35;
+}
+
+/* BOTON WHATSAPP */
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+z-index:1000;
+background:#25D366;
+color:white;
+text-decoration:none;
+padding:14px 19px;
+border-radius:35px;
+font-weight:bold;
+font-size:16px;
+box-shadow:0 4px 12px #00000030;
+}
+
+.whatsapp:hover{
+background:#128C7E;
+}
+
+/* PIE DE PAGINA */
+
+footer{
+background:#173d35;
+color:white;
+text-align:center;
+padding:35px 15px;
+}
+
 footer a{color:#f3c879}
-@media(max-width:600px){header{justify-content:center;text-align:center}nav a{margin:5px 8px;display:inline-block}.hero{min-height:420px;padding:65px 6%}section{padding:48px 6%}}
+
+@media(max-width:600px){
+
+header{
+justify-content:center;
+text-align:center;
+}
+
+nav a{
+margin:5px 8px;
+display:inline-block;
+}
+
+.hero{
+min-height:420px;
+padding:65px 6%;
+}
+
+section{padding:48px 6%}
+
+.contacto-box{padding:20px}
+
+.whatsapp{
+right:12px;
+bottom:12px;
+font-size:14px;
+padding:12px 15px;
+}
+
+}
 </style>
 </head>
+
 <body>
 
+<!-- ENCABEZADO -->
+
 <header>
+
 <div class="logo">🌎 María Soledad | Mis viajes</div>
+
 <nav>
 <a href="#inicio">Inicio</a>
 <a href="#destinos">Destinos</a>
 <a href="#videos">YouTube</a>
 <a href="#galeria">Galería</a>
+<a href="#contacto">Consultas</a>
 </nav>
+
 </header>
 
+<!-- PORTADA -->
+
 <div class="hero" id="inicio">
+
 <div>
+
 <h1>El mundo está para descubrirlo</h1>
-<p>Bienvenidos a mis viajes y aventuras. Acompáñame a descubrir lugares, paisajes y experiencias inolvidables.</p>
-<a class="btn" href="https://www.youtube.com/@MariaSoledadPavezCastillo" target="_blank">▶ Ver mis viajes</a>
-<a class="btn" href="#destinos">Conocer más</a>
+
+<p>
+Bienvenidos a mis viajes y aventuras.
+Acompáñame a descubrir lugares, paisajes
+y experiencias inolvidables.
+</p>
+
+<a class="btn"
+href="https://www.youtube.com/@MariaSoledadPavezCastillo"
+target="_blank"
+rel="noopener">
+▶ Ver mis viajes
+</a>
+
+<a class="btn" href="#destinos">
+Conocer más
+</a>
+
 </div>
 </div>
+
+<!-- MUSICA -->
+
+<section class="music" id="musica">
+
+<h2>🎵 Música para acompañar tus viajes</h2>
+
+<p class="intro">
+Disfruta de la música de Europe:
+The Final Countdown.
+</p>
+
+<div class="music-box">
+
+<audio id="miMusica" loop preload="none">
+<source src="musica/the-final-countdown.mp3" type="audio/mpeg">
+Tu navegador no soporta audio.
+</audio>
+
+<p>🎸 Europe - The Final Countdown</p>
+
+<button class="music-button" onclick="reproducirMusica()">
+▶ Reproducir
+</button>
+
+<button class="music-button" onclick="pausarMusica()">
+⏸ Pausar
+</button>
+
+<br><br>
+
+<label for="volumen">🔊 Volumen:</label>
+
+<input
+id="volumen"
+type="range"
+min="0"
+max="1"
+step="0.1"
+value="0.5"
+oninput="cambiarVolumen(this.value)"
+>
+
+<p id="estadoMusica" aria-live="polite">
+Presiona reproducir para escuchar.
+</p>
+
+</div>
+</section>
+
+<!-- PRESENTACION -->
 
 <section>
+
 <h2>¡Bienvenidos a mi mundo viajero!</h2>
-<p class="intro">Soy María Soledad Pavez Castillo. Me encanta conocer nuevos lugares, disfrutar de la naturaleza, descubrir paisajes y compartir cada experiencia. En esta página quiero reunir mis aventuras y compartirlas contigo.</p>
+
+<p class="intro">
+Soy María Soledad Pavez Castillo.
+Me encanta conocer nuevos lugares,
+disfrutar de la naturaleza, descubrir paisajes
+y compartir cada experiencia.
+En esta página quiero reunir mis aventuras
+y compartirlas contigo.
+</p>
+
 </section>
+
+<!-- DESTINOS -->
 
 <section id="destinos">
+
 <h2>Mis viajes y destinos</h2>
-<p class="intro">Cada viaje tiene una historia y cada lugar un recuerdo especial. Aquí encontrarás algunas de mis aventuras.</p>
+
+<p class="intro">
+Cada viaje tiene una historia y cada lugar
+un recuerdo especial.
+Aquí encontrarás algunas de mis aventuras.
+</p>
+
 <div class="cards">
+
 <div class="card">
+
 <img src="miami2.jpg" alt="Mi crucero por Miami">
-<div class="card-content"><h3>Desde Chile a Perú y de aqui al puerto de  Miami</h3><p>Navegando en el Wonder of the Seas (El 3° crucero mas grande del mundo).</p></div>
+
+<div class="card-content">
+
+<h3>Desde Chile a Perú y de aquí al puerto de Miami</h3>
+
+<p>
+Navegando en el Wonder of the Seas,
+el tercer crucero más grande del mundo.
+</p>
+
 </div>
+</div>
+
 <div class="card">
-<img src="brasil.jpg" alt="Mi viaje a las cataratas de Iguazu de Brasil, Paraguay y Mendoza">
-<div class="card-content"><h3>Primero la central Hidroelectrica en Brasil</h3><p>Luego las cataratas de Iguazu y rueda en Brasil, luego Paraguay y Mendoza.</p></div>
+
+<img src="brasil.jpg" alt="Viaje a Brasil y cataratas de Iguazú">
+
+<div class="card-content">
+
+<h3>La central hidroeléctrica en Brasil</h3>
+
+<p>
+Luego las cataratas de Iguazú y la rueda
+en Brasil, Paraguay y Mendoza.
+</p>
+
 </div>
+</div>
+
 <div class="card">
-<img src="buenosaires.jpg" alt="Mi viaje a Buenos aires , Argentina">
-<div class="card-content"><h3>Visita a la casa Rosada, plaza de mayo y caminito</h3><p>y el encanto de Puerto Madero en Buenos Aires, Argentina.</p></div>
+
+<img src="buenosaires.jpg" alt="Buenos Aires Argentina">
+
+<div class="card-content">
+
+<h3>Casa Rosada, Plaza de Mayo y Caminito</h3>
+
+<p>
+Y el encanto de Puerto Madero
+en Buenos Aires, Argentina.
+</p>
+
 </div>
+</div>
+
 </div>
 </section>
+
+<!-- YOUTUBE -->
 
 <section class="youtube" id="videos">
+
 <h2>Mis videos en YouTube</h2>
-<p class="intro">¡Mis aventuras también están en video! Visita mi canal y acompáñame en cada recorrido.</p>
+
+<p class="intro">
+¡Mis aventuras también están en video!
+Visita mi canal y acompáñame en cada recorrido.
+</p>
+
 <div class="youtube-box">
+
 <h3>📺 María Soledad Pavez Castillo</h3>
+
 <p>Viajes, lugares, paisajes y momentos para recordar.</p>
+
 <br>
-<a class="btn" href="https://www.youtube.com/@MariaSoledadPavezCastillo" target="_blank">▶ VISITAR MI CANAL</a>
+
+<a class="btn"
+href="https://www.youtube.com/@MariaSoledadPavezCastillo"
+target="_blank"
+rel="noopener">
+▶ VISITAR MI CANAL
+</a>
+
 <br><br>
-<a href="https://www.youtube.com/@MariaSoledadPavezCastillo?sub_confirmation=1" target="_blank">❤️ Suscríbete a mi canal</a>
+
+<a
+href="https://www.youtube.com/@MariaSoledadPavezCastillo?sub_confirmation=1"
+target="_blank"
+rel="noopener">
+❤️ Suscríbete a mi canal
+</a>
+
 </div>
 </section>
+
+<!-- GALERIA -->
 
 <section id="galeria">
+
 <h2>Galería de viajes</h2>
-<p class="intro">Un mundo de paisajes y lugares maravillosos.</p>
+
+<p class="intro">
+Un mundo de paisajes y lugares maravillosos.
+</p>
+
 <div class="gallery">
-<img src="mendoza.jpg" alt="Un tour en la ciudad de Mendoza, Argentina">
-<img src="chiloe.jpg" alt="Mi viaje a Chiloe, embarcando en barcazas a la isla en Chile">
-<img src="hornopiren.jpg" alt="Mi viaje a Hornopiren, tierra de Mapuches , Chile">
-<img src="laserena.jpg" alt="Mi viaje a la Serena y visita al faro, valle de elqui, la pisquera, embalse puclaro en Coquimbo subida al barco pirata, la cruz del Milenio, Chile">
+
+<img src="mendoza.jpg" alt="Tour en Mendoza, Argentina">
+
+<img src="chiloe.jpg" alt="Viaje a Chiloé, Chile">
+
+<img src="hornopiren.jpg" alt="Viaje a Hornopirén, Chile">
+
+<img src="laserena.jpg" alt="Viaje a La Serena y Valle de Elqui, Chile">
+
 </div>
 </section>
 
+<!-- FORMULARIO DE CONSULTAS -->
+
+<section class="contacto" id="contacto">
+
+<h2>📩 Contáctame</h2>
+
+<p class="intro">
+¿Quieres hacerme una consulta, compartir
+una experiencia o conversar sobre viajes?
+Escríbeme. ¡Será un gusto recibir tu mensaje!
+</p>
+
+<div class="contacto-box">
+
+<form
+action="https://formsubmit.co/pavezcastillomariasoledad@gmail.com"
+method="POST">
+
+<input
+type="text"
+name="nombre"
+placeholder="Tu nombre completo"
+required
+>
+
+<input
+type="email"
+name="email"
+placeholder="Tu correo electrónico"
+required
+>
+
+<input
+type="text"
+name="asunto"
+placeholder="Asunto de tu consulta"
+required
+>
+
+<textarea
+name="mensaje"
+rows="6"
+placeholder="Escribe aquí tu mensaje..."
+required
+></textarea>
+
+<input
+type="hidden"
+name="_subject"
+value="Nueva consulta desde Los viajes de María Soledad"
+>
+
+<input
+type="hidden"
+name="_captcha"
+value="true"
+>
+
+<button class="enviar" type="submit">
+📨 Enviar consulta
+</button>
+
+</form>
+
+</div>
+</section>
+
+<!-- PIE DE PAGINA -->
+
 <footer>
+
 <h3>🌎 Los viajes de María Soledad</h3>
+
 <p>Gracias por acompañarme en esta aventura.</p>
-<p><a href="https://www.youtube.com/@MariaSoledadPavezCastillo" target="_blank">Mi canal de YouTube</a></p>
-<p style="margin-top:18px;font-size:12px">© 2026 María Soledad Pavez Castillo</p>
+
+<p>
+<a
+href="https://www.youtube.com/@MariaSoledadPavezCastillo"
+target="_blank"
+rel="noopener">
+Mi canal de YouTube
+</a>
+</p>
+
+<p style="margin-top:18px;font-size:12px">
+© 2026 María Soledad Pavez Castillo
+</p>
+
 </footer>
+
+<!-- BOTON FLOTANTE WHATSAPP -->
+
+<a
+class="whatsapp"
+href="https://wa.me/569XXXXXXXX"
+target="_blank"
+rel="noopener"
+aria-label="Contactar por WhatsApp">
+💬 WhatsApp
+</a>
+
+<!-- FUNCIONES DE MUSICA -->
+
+<script>
+
+const musica = document.getElementById("miMusica");
+
+const estadoMusica = document.getElementById("estadoMusica");
+
+musica.volume = 0.5;
+
+function reproducirMusica(){
+
+musica.play().then(function(){
+
+estadoMusica.textContent = "🎵 Reproduciendo The Final Countdown";
+
+}).catch(function(){
+
+estadoMusica.textContent = "No se pudo reproducir. Comprueba el archivo MP3.";
+
+});
+
+}
+
+function pausarMusica(){
+
+musica.pause();
+
+estadoMusica.textContent = "⏸ Música pausada";
+
+}
+
+function cambiarVolumen(valor){
+
+musica.volume = Number(valor);
+
+}
+
+</script>
 
 </body>
 </html>
+
