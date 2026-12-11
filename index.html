@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -12,7 +11,6 @@
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-
 html{scroll-behavior:smooth}
 
 body{
@@ -121,7 +119,6 @@ display:block;
 .card-content{padding:20px}
 
 .card h3{color:#214b40;margin-bottom:8px}
-
 .card p{color:#66716c;font-size:14px}
 
 .youtube{background:#e8eee9}
@@ -151,7 +148,7 @@ object-fit:cover;
 border-radius:12px;
 }
 
-/* REPRODUCTOR MUSICAL */
+/* REPRODUCTOR DE MUSICA */
 
 .music{
 background:#e8eee9;
@@ -191,7 +188,13 @@ width:130px;
 vertical-align:middle;
 }
 
-/* FORMULARIO DE CONTACTO */
+#estadoMusica{
+margin-top:15px;
+font-size:13px;
+color:#58645f;
+}
+
+/* FORMULARIO */
 
 .contacto{background:#f7f7f4}
 
@@ -233,7 +236,7 @@ background:#d9a85b;
 color:#173d35;
 }
 
-/* BOTON WHATSAPP */
+/* WHATSAPP */
 
 .whatsapp{
 position:fixed;
@@ -250,11 +253,7 @@ font-size:16px;
 box-shadow:0 4px 12px #00000030;
 }
 
-.whatsapp:hover{
-background:#128C7E;
-}
-
-/* PIE DE PAGINA */
+.whatsapp:hover{background:#128C7E}
 
 footer{
 background:#173d35;
@@ -331,8 +330,7 @@ y experiencias inolvidables.
 
 <a class="btn"
 href="https://www.youtube.com/@MariaSoledadPavezCastillo"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 ▶ Ver mis viajes
 </a>
 
@@ -386,7 +384,7 @@ oninput="cambiarVolumen(this.value)"
 >
 
 <p id="estadoMusica" aria-live="polite">
-Presiona reproducir para escuchar.
+Intentando iniciar la música...
 </p>
 
 </div>
@@ -495,8 +493,7 @@ Visita mi canal y acompáñame en cada recorrido.
 
 <a class="btn"
 href="https://www.youtube.com/@MariaSoledadPavezCastillo"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 ▶ VISITAR MI CANAL
 </a>
 
@@ -504,8 +501,7 @@ rel="noopener">
 
 <a
 href="https://www.youtube.com/@MariaSoledadPavezCastillo?sub_confirmation=1"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 ❤️ Suscríbete a mi canal
 </a>
 
@@ -613,8 +609,7 @@ value="true"
 <p>
 <a
 href="https://www.youtube.com/@MariaSoledadPavezCastillo"
-target="_blank"
-rel="noopener">
+target="_blank" rel="noopener">
 Mi canal de YouTube
 </a>
 </p>
@@ -625,15 +620,17 @@ Mi canal de YouTube
 
 </footer>
 
-<!-- BOTON FLOTANTE WHATSAPP -->
+<!-- WHATSAPP -->
 
 <a
 class="whatsapp"
-href="https://wa.me/569XXXXXXXX"
+href="https://wa.me/56993721734?text=Hola%20Mar%C3%ADa%20Soledad%2C%20visite%20tu%20p%C3%A1gina%20web%20de%20viajes."
 target="_blank"
 rel="noopener"
-aria-label="Contactar por WhatsApp">
-💬 WhatsApp
+aria-label="Contactar a María Soledad por WhatsApp">
+
+💬 Escríbeme por WhatsApp
+
 </a>
 
 <!-- FUNCIONES DE MUSICA -->
@@ -646,19 +643,43 @@ const estadoMusica = document.getElementById("estadoMusica");
 
 musica.volume = 0.5;
 
+// INTENTAR REPRODUCIR AUTOMATICAMENTE
+
+window.addEventListener("load", function(){
+
+musica.play().then(function(){
+
+estadoMusica.textContent =
+"🎵 Reproduciendo The Final Countdown";
+
+}).catch(function(){
+
+estadoMusica.textContent =
+"Pulsa Reproducir para escuchar la música.";
+
+});
+
+});
+
+// BOTON REPRODUCIR
+
 function reproducirMusica(){
 
 musica.play().then(function(){
 
-estadoMusica.textContent = "🎵 Reproduciendo The Final Countdown";
+estadoMusica.textContent =
+"🎵 Reproduciendo The Final Countdown";
 
 }).catch(function(){
 
-estadoMusica.textContent = "No se pudo reproducir. Comprueba el archivo MP3.";
+estadoMusica.textContent =
+"No se pudo reproducir. Comprueba el archivo MP3.";
 
 });
 
 }
+
+// BOTON PAUSAR
 
 function pausarMusica(){
 
@@ -667,6 +688,8 @@ musica.pause();
 estadoMusica.textContent = "⏸ Música pausada";
 
 }
+
+// CONTROL DE VOLUMEN
 
 function cambiarVolumen(valor){
 
@@ -678,4 +701,3 @@ musica.volume = Number(valor);
 
 </body>
 </html>
-
