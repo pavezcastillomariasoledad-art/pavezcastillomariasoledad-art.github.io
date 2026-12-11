@@ -141,12 +141,45 @@ gap:12px;
 margin-top:30px;
 }
 
-.gallery img{
-width:100%;
-height:220px;
-object-fit:cover;
-border-radius:12px;
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+margin-top:30px;
 }
+
+.foto-card{
+background:white;
+border-radius:14px;
+overflow:hidden;
+box-shadow:0 5px 20px #00000012;
+}
+
+.foto-card img{
+width:100%;
+height:260px;
+object-fit:contain;
+background:#f0f0ed;
+display:block;
+}
+
+.foto-texto{
+padding:18px;
+text-align:center;
+}
+
+.foto-texto h3{
+color:#214b40;
+font-size:19px;
+margin-bottom:8px;
+}
+
+.foto-texto p{
+color:#66716c;
+font-size:14px;
+}
+
 
 /* REPRODUCTOR DE MUSICA */
 
